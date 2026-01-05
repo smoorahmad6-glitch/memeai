@@ -1,0 +1,5 @@
+{
+  "name": "MemeGen AI - صانع الميمات الذكي",
+  "description": "Smart meme generator using Google Gemini to create funny captions for your images automatically in Arabic and English.",
+  "requestFramePermissions": []
+}
